@@ -131,6 +131,7 @@
   .form-submit{grid-column:1 / -1;}
   .contact-alt{margin-top:18px;color:var(--ink-soft);font-size:15px;}
   .contact-alt a{color:var(--ink);font-weight:600;}
+  .form-success{font-family:'Newsreader',serif;font-size:20px;color:var(--ink);line-height:1.5;margin-top:32px;}
 
   footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:14px;}
   .foot-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;}
@@ -354,5 +355,30 @@
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+  (function(){
+    var form = document.querySelector('.contact-form');
+    if(!form) return;
+    form.addEventListener('submit', async function(e){
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      var label = btn ? btn.textContent : '';
+      if(btn){ btn.disabled = true; btn.textContent = 'Sending...'; }
+      try{
+        var res = await fetch('https://api.web3forms.com/submit', { method:'POST', body: new FormData(form) });
+        var data = await res.json();
+        if(data.success){
+          form.innerHTML = '<p class="form-success">Thank you. Your message is on its way, and we\'ll be in touch soon.</p>';
+        } else {
+          if(btn){ btn.disabled = false; btn.textContent = label; }
+          alert('Something went wrong. Please email hello@practiceasis.com.');
+        }
+      } catch(err){
+        if(btn){ btn.disabled = false; btn.textContent = label; }
+        alert('Something went wrong. Please email hello@practiceasis.com.');
+      }
+    });
+  })();
+</script>
 </body>
 </html>
