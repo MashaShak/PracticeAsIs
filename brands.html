@@ -128,7 +128,11 @@
   .form-submit{grid-column:1 / -1;}
   .contact-alt{margin-top:18px;color:var(--ink-soft);font-size:15px;}
   .contact-alt a{color:var(--ink);font-weight:600;}
-  .form-success{font-family:'Newsreader',serif;font-size:20px;color:var(--ink);line-height:1.5;margin-top:32px;}
+  .form-success{margin-top:32px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:22px 24px;max-width:680px;display:flex;gap:14px;align-items:flex-start;}
+  .form-success .fs-check{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;}
+  .form-success .fs-text{display:flex;flex-direction:column;gap:4px;}
+  .form-success .fs-text strong{font-family:'Newsreader',serif;font-size:20px;font-weight:600;color:var(--ink);}
+  .form-success .fs-text span{color:var(--ink-soft);font-size:15.5px;line-height:1.5;}
 
   footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:14px;}
   .foot-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;}
@@ -347,7 +351,7 @@
         var res = await fetch('https://api.web3forms.com/submit', { method:'POST', body: new FormData(form) });
         var data = await res.json();
         if(data.success){
-          form.innerHTML = '<p class="form-success">Thank you. Your message is on its way, and we\'ll be in touch soon.</p>';
+          form.innerHTML = '<div class="form-success"><span class="fs-check">✓</span><div class="fs-text"><strong>Message sent</strong><span>Thank you. We\'ll be in touch soon.</span></div></div>';
         } else {
           if(btn){ btn.disabled = false; btn.textContent = label; }
           alert('Something went wrong. Please email hello@practiceasis.com.');
