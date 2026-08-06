@@ -300,7 +300,10 @@
     <div class="section-tag">Plan an event</div>
     <h2 class="section-head">Planning something? Let's make it effortless</h2>
     <p class="section-sub">Tell us about your event and we'll come back with formats and an all-in quote. No coordination headaches on your end.</p>
-    <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="34294eae-a156-4693-b285-5bf48f243833">
+      <input type="hidden" name="subject" value="New brand event inquiry via practiceasis.com">
+      <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
       <div class="field">
         <label for="email">Your email</label>
         <input id="email" type="email" name="email" required placeholder="you@brand.com">
