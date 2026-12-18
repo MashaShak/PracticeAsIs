@@ -214,8 +214,8 @@
       </div>
       <div class="card">
         <div class="kicker">Turnkey</div>
-        <h3>One contact. Zero flakes</h3>
-        <p>We handle the talent, timing, and logistics, and we show up early.</p>
+        <h3>One contact for everything</h3>
+        <p>We handle the talent, timing, and logistics, so you have less to manage.</p>
       </div>
     </div>
   </div>
@@ -224,7 +224,7 @@
 <section class="alt" id="formats">
   <div class="wrap">
     <div class="section-tag">What we create</div>
-    <h2 class="section-head">One partner. Any format, any scale</h2>
+    <h2 class="section-head">One partner. Many formats</h2>
     <p class="section-sub">Lead with a signature sound experience, or build a multi-part wellness activation. Need five yoga teachers for a festival or a breathwork lead for a retreat? We staff it from a network we trust, and you still deal with one person.</p>
     <div class="mod">
       <div class="feature" style="background-image:linear-gradient(to top, rgba(15,13,11,.9) 0%, rgba(15,13,11,.4) 50%, rgba(15,13,11,.15) 100%), url('images/brands_sound.jpeg');">
@@ -236,7 +236,7 @@
         <div class="card">
           <div class="kicker">Movement</div>
           <h3>Yoga &amp; movement events</h3>
-          <p>Classes and flows for pop-ups, festivals, and influencer mornings, staffed to any headcount with vetted teachers.</p>
+          <p>Classes and flows for pop-ups, festivals, and influencer mornings, with vetted teachers matched to your headcount.</p>
         </div>
         <div class="card">
           <div class="kicker">Reset</div>
@@ -307,14 +307,22 @@
   <div class="wrap">
     <div class="section-tag">Plan an event</div>
     <h2 class="section-head">Planning something? Let's make it effortless</h2>
-    <p class="section-sub">Tell us about your event and we'll come back with formats and an all-in quote. No coordination headaches on your end.</p>
+    <p class="section-sub">Tell us about your event and we'll come back with formats and an all-in quote.</p>
     <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="34294eae-a156-4693-b285-5bf48f243833">
       <input type="hidden" name="subject" value="New brand event inquiry via practiceasis.com">
       <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
       <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" type="text" name="name" required autocomplete="name">
+      </div>
+      <div class="field">
         <label for="email">Your email</label>
         <input id="email" type="email" name="email" required placeholder="you@brand.com">
+      </div>
+      <div class="field">
+        <label for="company">Company</label>
+        <input id="company" type="text" name="company" autocomplete="organization">
       </div>
       <div class="field">
         <label for="guests">Guest count</label>
@@ -323,6 +331,10 @@
       <div class="field">
         <label for="date">Event date (optional)</label>
         <input id="date" type="text" name="event_date" placeholder="Approximate is fine">
+      </div>
+      <div class="field">
+        <label for="heard">How did you hear about us? (optional)</label>
+        <input id="heard" type="text" name="heard_about_us" placeholder="Google, Instagram, a friend...">
       </div>
       <div class="field full">
         <label for="message">Your message</label>

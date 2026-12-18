@@ -183,7 +183,7 @@
       <h1>Keep your people and keep them engaged</h1>
       <p class="lead">You don't need a Google budget to make your team feel invested in. We bring recurring in-office wellbeing sessions that reduce burnout, lift engagement, and give your team a benefit they actually feel.</p>
       <div class="hero-cta">
-        <a class="btn" href="#contact">Get a sample session</a>
+        <a class="btn" href="#contact">Plan a session</a>
         <a class="btn btn-ghost" href="#outcomes">See how it helps your team</a>
       </div>
       <p class="hero-note" style="margin-top:22px;">Trusted by teams at Meta, On Running, QC Spa, Lightning Society, and more.</p>
@@ -204,7 +204,7 @@
   <div class="wrap">
     <div class="section-tag">Why teams book this</div>
     <h2 class="section-head">Wellbeing your People team can put in the report</h2>
-    <p class="section-sub">It's a recurring perk that maps directly to the numbers you're measured on, and we hand you the attendance and feedback to show it.</p>
+    <p class="section-sub">It's a recurring perk that maps directly to the numbers you're measured on, with attendance and feedback recaps available on request.</p>
     <div class="grid cols-3">
       <div class="card">
         <div class="kicker">Retention</div>
@@ -278,17 +278,13 @@
       <div class="step">
         <div class="num">2</div>
         <h3>We bring the session</h3>
-        <p>We deliver it ourselves or place the right vetted practitioner. You get one point of contact and zero coordination headaches.</p>
+        <p>We deliver it ourselves or place the right vetted practitioner. You get one point of contact throughout.</p>
       </div>
       <div class="step">
         <div class="num">3</div>
-        <h3>You get the proof</h3>
-        <p>A short recap after each session: attendance and a snapshot of how the team responded, ready for your engagement or wellbeing reporting.</p>
+        <h3>Extras on request</h3>
+        <p>Need attendance numbers, team feedback, or a short recap for your reporting? Just ask when you book.</p>
       </div>
-    </div>
-    <div class="guarantee">
-      <div>✷</div>
-      <div><strong>Risk-free guarantee.</strong> If your team doesn't click with a session, the next one is on us. You should never pay for a session that didn't land.</div>
     </div>
   </div>
 </section>
@@ -328,14 +324,22 @@
   <div class="wrap">
     <div class="section-tag">Get in touch</div>
     <h2 class="section-head">Give your team a benefit they'll actually feel</h2>
-    <p class="section-sub">Tell us a little about your team and we'll suggest a simple way to start, including a sample session so you can see it before you commit.</p>
+    <p class="section-sub">Tell us a little about your team and we'll suggest a simple way to start.</p>
     <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="34294eae-a156-4693-b285-5bf48f243833">
       <input type="hidden" name="subject" value="New team wellbeing inquiry via practiceasis.com">
       <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
       <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" type="text" name="name" required autocomplete="name">
+      </div>
+      <div class="field">
         <label for="email">Your email</label>
         <input id="email" type="email" name="email" required placeholder="you@company.com">
+      </div>
+      <div class="field">
+        <label for="company">Company</label>
+        <input id="company" type="text" name="company" autocomplete="organization">
       </div>
       <div class="field">
         <label for="team">Size of your team</label>
@@ -344,6 +348,10 @@
       <div class="field">
         <label for="date">Desired date (optional)</label>
         <input id="date" type="text" name="desired_date" placeholder="Approximate is fine">
+      </div>
+      <div class="field">
+        <label for="heard">How did you hear about us? (optional)</label>
+        <input id="heard" type="text" name="heard_about_us" placeholder="Google, Instagram, a friend...">
       </div>
       <div class="field full">
         <label for="message">Your message</label>
